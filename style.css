@@ -457,6 +457,7 @@ select:focus-visible,
 }
 
 .card:hover,
+.card:focus,
 .card:focus-visible {
   transform: translateY(-4px);
   box-shadow: var(--shadow-lift);
@@ -509,7 +510,7 @@ select:focus-visible,
 }
 
 /* ===== Responsive: single column below 768px ===== */
-@media (max-width: 767px) {
+@media (max-width: 768px) {
   .app {
     grid-template-columns: 1fr;
     grid-template-rows: auto auto 1fr;
